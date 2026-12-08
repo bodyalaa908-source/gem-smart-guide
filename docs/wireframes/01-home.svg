@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif" font-size="13">
+<rect width="800" height="520" fill="#fff" stroke="#999"/>
+<text x="620" y="512" font-size="11" fill="#888">Wireframe · Home page (desktop 1440 → scaled)</text>
+<rect x="0" y="0" width="800" height="44" fill="#1b2a3b" stroke="#1b2a3b" rx="3"/>
+<text x="14" y="27" font-size="15" fill="#d7b56d" font-weight="bold">GEM Smart Guide</text>
+<text x="250" y="27" font-size="12" fill="#ddd" >Home</text>
+<text x="304" y="27" font-size="12" fill="#ddd" >Exhibits</text>
+<text x="390" y="27" font-size="12" fill="#ddd" >Services</text>
+<text x="476" y="27" font-size="12" fill="#ddd" >Guide</text>
+<text x="538" y="27" font-size="12" fill="#ddd" >Translator</text>
+<text x="640" y="27" font-size="12" fill="#ddd" >FAQ</text>
+<rect x="690" y="10" width="96" height="24" fill="#d7b56d" stroke="#d7b56d" rx="3"/>
+<text x="738.0" y="26.0" text-anchor="middle" font-size="12" fill="#333" >Login</text>
+<rect x="0" y="44" width="800" height="200" fill="#e6e6e6" stroke="#888"/><line x1="0" y1="44" x2="800" y2="244" stroke="#bbb"/><line x1="800" y1="44" x2="0" y2="244" stroke="#bbb"/>
+<text x="235.0" y="148.0" font-size="12" fill="#666" >hero photo + title "Discover the Grand Egyptian Museum"</text>
+<rect x="40" y="170" width="160" height="36" fill="#d7b56d" stroke="#888" rx="3"/>
+<text x="120.0" y="192.0" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">Explore exhibits</text>
+<rect x="210" y="170" width="160" height="36" fill="#fff" stroke="#888" rx="3"/>
+<text x="290.0" y="192.0" text-anchor="middle" font-size="13" fill="#333" >Try the translator</text>
+<text x="40" y="280" font-size="16" fill="#333" font-weight="bold">Featured exhibits</text>
+<rect x="40" y="295" width="170" height="110" fill="#e6e6e6" stroke="#888"/><line x1="40" y1="295" x2="210" y2="405" stroke="#bbb"/><line x1="210" y1="295" x2="40" y2="405" stroke="#bbb"/>
+<text x="104.0" y="354.0" font-size="12" fill="#666" >exhibit</text>
+<text x="40" y="422" font-size="12" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="40" y="438" font-size="11" fill="#333" >period</text>
+<rect x="225" y="295" width="170" height="110" fill="#e6e6e6" stroke="#888"/><line x1="225" y1="295" x2="395" y2="405" stroke="#bbb"/><line x1="395" y1="295" x2="225" y2="405" stroke="#bbb"/>
+<text x="289.0" y="354.0" font-size="12" fill="#666" >exhibit</text>
+<text x="225" y="422" font-size="12" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="225" y="438" font-size="11" fill="#333" >period</text>
+<rect x="410" y="295" width="170" height="110" fill="#e6e6e6" stroke="#888"/><line x1="410" y1="295" x2="580" y2="405" stroke="#bbb"/><line x1="580" y1="295" x2="410" y2="405" stroke="#bbb"/>
+<text x="474.0" y="354.0" font-size="12" fill="#666" >exhibit</text>
+<text x="410" y="422" font-size="12" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="410" y="438" font-size="11" fill="#333" >period</text>
+<rect x="595" y="295" width="170" height="110" fill="#e6e6e6" stroke="#888"/><line x1="595" y1="295" x2="765" y2="405" stroke="#bbb"/><line x1="765" y1="295" x2="595" y2="405" stroke="#bbb"/>
+<text x="659.0" y="354.0" font-size="12" fill="#666" >exhibit</text>
+<text x="595" y="422" font-size="12" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="595" y="438" font-size="11" fill="#333" >period</text>
+<rect x="40" y="455" width="720" height="40" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="400.0" y="479.0" text-anchor="middle" font-size="13" fill="#333" >Visitor services · FAQ · Contact</text></svg>

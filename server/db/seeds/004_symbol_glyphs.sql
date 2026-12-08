@@ -1,0 +1,25 @@
+-- Fills symbol_dictionary.unicode_char for the seeded signs (Unicode Egyptian Hieroglyphs block). Safe to re-run.
+UPDATE symbol_dictionary SET unicode_char = '𓄿' WHERE gardiner_code = 'G1' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓇋' WHERE gardiner_code = 'M17' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓂝' WHERE gardiner_code = 'D36' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓅱' WHERE gardiner_code = 'G43' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓃀' WHERE gardiner_code = 'D58' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓊪' WHERE gardiner_code = 'Q3' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓆑' WHERE gardiner_code = 'I9' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓅓' WHERE gardiner_code = 'G17' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓈖' WHERE gardiner_code = 'N35' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓂋' WHERE gardiner_code = 'D21' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓉔' WHERE gardiner_code = 'O4' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓎛' WHERE gardiner_code = 'V28' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓐍' WHERE gardiner_code = 'Aa1' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓄡' WHERE gardiner_code = 'F32' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓋴' WHERE gardiner_code = 'S29' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓈙' WHERE gardiner_code = 'N37' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓈎' WHERE gardiner_code = 'N29' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓎡' WHERE gardiner_code = 'V31' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓎼' WHERE gardiner_code = 'W11' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓏏' WHERE gardiner_code = 'X1' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓍿' WHERE gardiner_code = 'V13' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓂧' WHERE gardiner_code = 'D46' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓆓' WHERE gardiner_code = 'I10' AND (unicode_char IS NULL OR unicode_char = '');
+UPDATE symbol_dictionary SET unicode_char = '𓏤' WHERE gardiner_code = 'Z1' AND (unicode_char IS NULL OR unicode_char = '');

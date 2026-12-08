@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif" font-size="13">
+<rect width="800" height="520" fill="#fff" stroke="#999"/>
+<text x="620" y="512" font-size="11" fill="#888">Wireframe · Exhibit catalogue</text>
+<rect x="0" y="0" width="800" height="44" fill="#1b2a3b" stroke="#1b2a3b" rx="3"/>
+<text x="14" y="27" font-size="15" fill="#d7b56d" font-weight="bold">GEM Smart Guide</text>
+<text x="250" y="27" font-size="12" fill="#ddd" >Home</text>
+<text x="304" y="27" font-size="12" fill="#ddd" >Exhibits</text>
+<text x="390" y="27" font-size="12" fill="#ddd" >Services</text>
+<text x="476" y="27" font-size="12" fill="#ddd" >Guide</text>
+<text x="538" y="27" font-size="12" fill="#ddd" >Translator</text>
+<text x="640" y="27" font-size="12" fill="#ddd" >FAQ</text>
+<rect x="690" y="10" width="96" height="24" fill="#d7b56d" stroke="#d7b56d" rx="3"/>
+<text x="738.0" y="26.0" text-anchor="middle" font-size="12" fill="#333" >Login</text>
+<text x="40" y="80" font-size="20" fill="#333" font-weight="bold">Exhibitions</text>
+<rect x="40" y="95" width="380" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="48" y="114.0" text-anchor="start" font-size="13" fill="#333" >Search…</text>
+<rect x="430" y="95" width="170" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="515.0" y="114.0" text-anchor="middle" font-size="13" fill="#333" >Category ▾</text>
+<rect x="610" y="95" width="150" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="685.0" y="114.0" text-anchor="middle" font-size="13" fill="#333" >Sort ▾</text>
+<rect x="40" y="145" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="40" y1="145" x2="270" y2="245" stroke="#bbb"/><line x1="270" y1="145" x2="40" y2="245" stroke="#bbb"/>
+<text x="134.0" y="199.0" font-size="12" fill="#666" >exhibit</text>
+<text x="40" y="263" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="40" y="279" font-size="11" fill="#333" >Category · period</text>
+<rect x="234" y="151" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="248.0" y="169.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="285" y="145" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="285" y1="145" x2="515" y2="245" stroke="#bbb"/><line x1="515" y1="145" x2="285" y2="245" stroke="#bbb"/>
+<text x="379.0" y="199.0" font-size="12" fill="#666" >exhibit</text>
+<text x="285" y="263" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="285" y="279" font-size="11" fill="#333" >Category · period</text>
+<rect x="479" y="151" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="493.0" y="169.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="530" y="145" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="530" y1="145" x2="760" y2="245" stroke="#bbb"/><line x1="760" y1="145" x2="530" y2="245" stroke="#bbb"/>
+<text x="624.0" y="199.0" font-size="12" fill="#666" >exhibit</text>
+<text x="530" y="263" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="530" y="279" font-size="11" fill="#333" >Category · period</text>
+<rect x="724" y="151" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="738.0" y="169.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="40" y="315" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="40" y1="315" x2="270" y2="415" stroke="#bbb"/><line x1="270" y1="315" x2="40" y2="415" stroke="#bbb"/>
+<text x="134.0" y="369.0" font-size="12" fill="#666" >exhibit</text>
+<text x="40" y="433" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="40" y="449" font-size="11" fill="#333" >Category · period</text>
+<rect x="234" y="321" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="248.0" y="339.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="285" y="315" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="285" y1="315" x2="515" y2="415" stroke="#bbb"/><line x1="515" y1="315" x2="285" y2="415" stroke="#bbb"/>
+<text x="379.0" y="369.0" font-size="12" fill="#666" >exhibit</text>
+<text x="285" y="433" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="285" y="449" font-size="11" fill="#333" >Category · period</text>
+<rect x="479" y="321" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="493.0" y="339.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="530" y="315" width="230" height="100" fill="#e6e6e6" stroke="#888"/><line x1="530" y1="315" x2="760" y2="415" stroke="#bbb"/><line x1="760" y1="315" x2="530" y2="415" stroke="#bbb"/>
+<text x="624.0" y="369.0" font-size="12" fill="#666" >exhibit</text>
+<text x="530" y="433" font-size="13" fill="#333" font-weight="bold">Exhibit name</text>
+<text x="530" y="449" font-size="11" fill="#333" >Category · period</text>
+<rect x="724" y="321" width="28" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="738.0" y="339.0" text-anchor="middle" font-size="13" fill="#333" >♡</text>
+<rect x="300" y="488" width="200" height="24" fill="#fff" stroke="#888" rx="3"/>
+<text x="400.0" y="504.0" text-anchor="middle" font-size="11" fill="#333" >‹ Prev   Page 1 of 4   Next ›</text></svg>

@@ -1,0 +1,22 @@
+# Render Blueprint: API (Node). Frontend is deployed on Vercel (see README).
+services:
+  - type: web
+    name: gem-smart-guide-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm run migrate && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: COOKIE_SAMESITE, value: none }      # client and API are on different domains
+      - { key: CLIENT_ORIGIN, sync: false }        # e.g. https://gem-smart-guide.vercel.app
+      - { key: DATABASE_URL, sync: false }         # Supabase Session pooler string
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: SUPABASE_BUCKET, value: gem-media }
+      - { key: SUPABASE_PRIVATE_BUCKET, value: gem-scans }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: ANTHROPIC_API_KEY, sync: false }    # optional
+      - { key: ANTHROPIC_MODEL, value: claude-sonnet-5-5 }

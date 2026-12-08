@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif" font-size="13">
+<rect width="800" height="520" fill="#fff" stroke="#999"/>
+<text x="620" y="512" font-size="11" fill="#888">Wireframe · Admin dashboard</text>
+<rect x="0" y="0" width="170" height="520" fill="#1b2a3b" stroke="#1b2a3b" rx="3"/>
+<text x="14" y="28" font-size="15" fill="#d7b56d" font-weight="bold">GEM Admin</text>
+<text x="18" y="64" font-size="13" fill="#ddd" >Dashboard</text>
+<text x="18" y="94" font-size="13" fill="#ddd" >Exhibits</text>
+<text x="18" y="124" font-size="13" fill="#ddd" >FAQs</text>
+<text x="18" y="154" font-size="13" fill="#ddd" >Locations</text>
+<text x="18" y="184" font-size="13" fill="#ddd" >Dictionary</text>
+<text x="18" y="214" font-size="13" fill="#ddd" >Reviews</text>
+<text x="18" y="244" font-size="13" fill="#ddd" >Messages</text>
+<text x="18" y="274" font-size="13" fill="#ddd" >Users</text>
+<text x="190" y="36" font-size="20" fill="#333" font-weight="bold">Dashboard</text>
+<rect x="190" y="52" width="138" height="60" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="259.0" y="86.0" text-anchor="middle" font-size="12" fill="#333" >24  Artifacts</text>
+<rect x="340" y="52" width="138" height="60" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="409.0" y="86.0" text-anchor="middle" font-size="12" fill="#333" >118  Visitors</text>
+<rect x="490" y="52" width="138" height="60" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="559.0" y="86.0" text-anchor="middle" font-size="12" fill="#333" >43  Scans</text>
+<rect x="640" y="52" width="138" height="60" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="709.0" y="86.0" text-anchor="middle" font-size="12" fill="#333" >6  Pending reviews</text>
+<rect x="190" y="128" width="290" height="160" fill="#fff" stroke="#888" rx="3"/>
+<text x="335.0" y="212.0" text-anchor="middle" font-size="13" fill="#333" >Searches per day (line chart)</text>
+<rect x="490" y="128" width="290" height="160" fill="#fff" stroke="#888" rx="3"/>
+<text x="635.0" y="212.0" text-anchor="middle" font-size="13" fill="#333" >Top searches (bar chart)</text>
+<rect x="190" y="300" width="290" height="170" fill="#fff" stroke="#888" rx="3"/>
+<text x="335.0" y="389.0" text-anchor="middle" font-size="13" fill="#333" >Top exhibits</text>
+<rect x="490" y="300" width="290" height="170" fill="#fff" stroke="#888" rx="3"/>
+<text x="635.0" y="389.0" text-anchor="middle" font-size="13" fill="#333" >Scans by status (pie) + recent activity</text></svg>

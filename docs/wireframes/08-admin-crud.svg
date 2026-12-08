@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif" font-size="13">
+<rect width="800" height="520" fill="#fff" stroke="#999"/>
+<text x="620" y="512" font-size="11" fill="#888">Wireframe · Admin: manage exhibits (table + modal form)</text>
+<rect x="0" y="0" width="170" height="520" fill="#1b2a3b" stroke="#1b2a3b" rx="3"/>
+<text x="14" y="28" font-size="15" fill="#d7b56d" font-weight="bold">GEM Admin</text>
+<text x="190" y="36" font-size="20" fill="#333" font-weight="bold">Exhibits</text>
+<rect x="190" y="50" width="250" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="198" y="68.0" text-anchor="start" font-size="13" fill="#333" >Search…</text>
+<rect x="450" y="50" width="100" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="500.0" y="68.0" text-anchor="middle" font-size="13" fill="#333" >Status ▾</text>
+<rect x="680" y="50" width="100" height="28" fill="#d7b56d" stroke="#888" rx="3"/>
+<text x="730.0" y="68.0" text-anchor="middle" font-size="13" fill="#333" >+ New</text>
+<rect x="190" y="92" width="590" height="30" fill="#f7f7f7" stroke="#888" rx="3"/>
+<text x="198" y="111.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 1       category       published        Edit   Delete</text>
+<rect x="190" y="126" width="590" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="198" y="145.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 2       category       published        Edit   Delete</text>
+<rect x="190" y="160" width="590" height="30" fill="#f7f7f7" stroke="#888" rx="3"/>
+<text x="198" y="179.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 3       category       published        Edit   Delete</text>
+<rect x="190" y="194" width="590" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="198" y="213.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 4       category       published        Edit   Delete</text>
+<rect x="190" y="228" width="590" height="30" fill="#f7f7f7" stroke="#888" rx="3"/>
+<text x="198" y="247.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 5       category       published        Edit   Delete</text>
+<rect x="190" y="262" width="590" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="198" y="281.0" text-anchor="start" font-size="11" fill="#333" >Exhibit 6       category       published        Edit   Delete</text>
+<rect x="260" y="150" width="420" height="330" fill="#fff" stroke="#333" rx="3"/>
+<text x="280" y="178" font-size="15" fill="#333" font-weight="bold">Edit exhibit</text>
+<rect x="280" y="192" width="195" height="34" fill="#fff" stroke="#888" rx="3"/>
+<text x="288" y="213.0" text-anchor="start" font-size="11" fill="#333" >Name (EN)</text>
+<rect x="485" y="192" width="195" height="34" fill="#fff" stroke="#888" rx="3"/>
+<text x="493" y="213.0" text-anchor="start" font-size="11" fill="#333" >Name (AR)</text>
+<rect x="280" y="242" width="195" height="34" fill="#fff" stroke="#888" rx="3"/>
+<text x="288" y="263.0" text-anchor="start" font-size="11" fill="#333" >Slug *</text>
+<rect x="485" y="242" width="195" height="34" fill="#fff" stroke="#888" rx="3"/>
+<text x="493" y="263.0" text-anchor="start" font-size="11" fill="#333" >Category ▾</text>
+<text x="280" y="310" font-size="12" fill="#333" font-weight="bold">Images · Audio (EN/AR) · QR code</text>
+<rect x="280" y="320" width="80" height="60" fill="#e6e6e6" stroke="#888"/><line x1="280" y1="320" x2="360" y2="380" stroke="#bbb"/><line x1="360" y1="320" x2="280" y2="380" stroke="#bbb"/>
+<text x="320.0" y="354.0" font-size="12" fill="#666" ></text>
+<rect x="370" y="320" width="80" height="60" fill="#e6e6e6" stroke="#888"/><line x1="370" y1="320" x2="450" y2="380" stroke="#bbb"/><line x1="450" y1="320" x2="370" y2="380" stroke="#bbb"/>
+<text x="410.0" y="354.0" font-size="12" fill="#666" ></text>
+<rect x="460" y="335" width="90" height="30" fill="#fff" stroke="#888" rx="3"/>
+<text x="505.0" y="354.0" text-anchor="middle" font-size="11" fill="#333" >Upload</text>
+<rect x="570" y="440" width="100" height="28" fill="#d7b56d" stroke="#888" rx="3"/>
+<text x="620.0" y="458.0" text-anchor="middle" font-size="12" fill="#333" >Save</text>
+<rect x="460" y="440" width="100" height="28" fill="#fff" stroke="#888" rx="3"/>
+<text x="510.0" y="458.0" text-anchor="middle" font-size="12" fill="#333" >Close</text></svg>

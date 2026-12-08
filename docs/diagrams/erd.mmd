@@ -1,0 +1,268 @@
+erDiagram
+  audio_guides {
+    int id PK
+    int exhibit_id FK
+    text lang
+    text storage_path
+    int duration_seconds
+    text transcript
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  categories {
+    int id PK
+    text type
+    text slug
+    text name_en
+    text name_ar
+    int sort_order
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  contact_messages {
+    int id PK
+    text name
+    text email
+    text subject
+    text message
+    text status
+    timestamptz created_at
+  }
+  detected_symbols {
+    bigint id PK
+    uuid scan_id FK
+    int symbol_id FK
+    int reading_order
+    jsonb bbox
+    numeric confidence
+    bool is_uncertain
+    text raw_code
+    text raw_transliteration
+    text raw_meaning
+  }
+  exhibit_images {
+    int id PK
+    int exhibit_id FK
+    text storage_path
+    text alt_en
+    text alt_ar
+    text credit
+    bool is_primary
+    int sort_order
+    timestamptz created_at
+  }
+  exhibits {
+    int id PK
+    text slug
+    int category_id FK
+    int location_id FK
+    text name_en
+    text name_ar
+    text description_en
+    text description_ar
+    text period_en
+    text period_ar
+    text significance_en
+    text significance_ar
+    bool location_verified
+    bool needs_verification
+    text status
+    bool is_featured
+    int view_count
+    uuid created_by FK
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  facilities {
+    int id PK
+    text slug
+    int category_id FK
+    int location_id FK
+    text name_en
+    text name_ar
+    text description_en
+    text description_ar
+    bool needs_verification
+    bool is_active
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  faqs {
+    int id PK
+    int category_id FK
+    text question_en
+    text question_ar
+    text answer_en
+    text answer_ar
+    int sort_order
+    bool needs_verification
+    bool is_published
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  favorites {
+    uuid user_id FK
+    int exhibit_id FK
+    timestamptz created_at
+  }
+  hieroglyphic_scans {
+    uuid id PK
+    uuid user_id FK
+    text original_image_path
+    text processed_image_path
+    jsonb region_bbox
+    text status
+    text quality_warning
+    text error_message
+    bool is_saved
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  museum_locations {
+    int id PK
+    text slug
+    text name_en
+    text name_ar
+    text description_en
+    text description_ar
+    text location_type
+    text floor_label
+    numeric map_x
+    numeric map_y
+    bool needs_verification
+    bool is_active
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  qr_codes {
+    int id PK
+    int exhibit_id FK
+    text code
+    int scan_count
+    timestamptz created_at
+  }
+  roles {
+    int id PK
+    text name
+    text description
+  }
+  search_logs {
+    bigint id PK
+    uuid user_id FK
+    text query
+    text normalized_query
+    text lang
+    text category
+    int result_count
+    timestamptz created_at
+  }
+  symbol_dictionary {
+    int id PK
+    text gardiner_code
+    text unicode_char
+    text sign_type
+    text transliteration
+    text meaning_en
+    text meaning_ar
+    text description_en
+    text description_ar
+    text reference
+    text review_status
+    uuid reviewed_by FK
+    timestamptz reviewed_at
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  translation_reviews {
+    int id PK
+    uuid translation_id FK
+    uuid reviewer_id FK
+    text decision
+    text notes
+    text corrected_en
+    text corrected_ar
+    timestamptz created_at
+  }
+  translation_sources {
+    int id PK
+    uuid translation_id FK
+    text title
+    text author
+    text url
+    text citation
+  }
+  translations {
+    uuid id PK
+    uuid scan_id FK
+    text reading_direction
+    text transliteration
+    text translation_en
+    text translation_ar
+    text context_en
+    text context_ar
+    numeric overall_confidence
+    text provider
+    bool is_prototype
+    text status
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  user_activity {
+    bigint id PK
+    uuid user_id FK
+    text action
+    text entity_type
+    text entity_id
+    jsonb metadata
+    text ip_address
+    timestamptz created_at
+  }
+  users {
+    uuid id PK
+    text email
+    text password_hash
+    text full_name
+    int role_id FK
+    text preferred_lang
+    bool is_active
+    timestamptz last_login_at
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  visitor_information {
+    int id PK
+    text info_key
+    text title_en
+    text title_ar
+    text content_en
+    text content_ar
+    bool needs_verification
+    timestamptz last_verified_at
+    uuid updated_by FK
+    int sort_order
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  roles ||--o{ users : "role_id"
+  users ||--o{ user_activity : "user_id"
+  categories ||--o{ exhibits : "category_id"
+  museum_locations ||--o{ exhibits : "location_id"
+  users ||--o{ exhibits : "created_by"
+  exhibits ||--o{ exhibit_images : "exhibit_id"
+  categories ||--o{ facilities : "category_id"
+  museum_locations ||--o{ facilities : "location_id"
+  categories ||--o{ faqs : "category_id"
+  users ||--o{ visitor_information : "updated_by"
+  exhibits ||--o{ audio_guides : "exhibit_id"
+  exhibits ||--o{ qr_codes : "exhibit_id"
+  users ||--o{ symbol_dictionary : "reviewed_by"
+  users ||--o{ hieroglyphic_scans : "user_id"
+  hieroglyphic_scans ||--o{ detected_symbols : "scan_id"
+  symbol_dictionary ||--o{ detected_symbols : "symbol_id"
+  hieroglyphic_scans ||--o{ translations : "scan_id"
+  translations ||--o{ translation_sources : "translation_id"
+  translations ||--o{ translation_reviews : "translation_id"
+  users ||--o{ translation_reviews : "reviewer_id"
+  users ||--o{ search_logs : "user_id"
+  users ||--o{ favorites : "user_id"
+  exhibits ||--o{ favorites : "exhibit_id"

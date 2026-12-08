@@ -1,0 +1,32 @@
+flowchart LR
+  subgraph Browser["Visitor / Staff browser"]
+    SPA["React SPA<br/>Vite · Tailwind · i18next (EN/AR, RTL)<br/>protected routes · Recharts"]
+  end
+  subgraph Vercel["Vercel (HTTPS)"]
+    CDN["Static hosting + SPA rewrites"]
+  end
+  subgraph Render["Render (HTTPS)"]
+    API["Express REST API /api/v1<br/>helmet · CORS · rate limits · Zod · sanitiser<br/>JWT in HTTP-only cookie · RBAC"]
+    WS["Socket.IO<br/>live scan / review notifications"]
+    Q["Background worker<br/>DB-backed queue (SKIP LOCKED)"]
+    Docs["Swagger UI /api/docs · /api/health"]
+  end
+  subgraph Supabase["Supabase"]
+    PG[("PostgreSQL<br/>21 tables · migrations · RLS")]
+    ST[["Storage<br/>public bucket: exhibit images, audio<br/>private bucket: visitor scans (signed URLs)"]]
+  end
+  AI["Recognition provider<br/>Gemini (free tier) or Claude vision"]
+  GH["GitHub Actions CI/CD<br/>tests · build · deploy hook"]
+
+  SPA -->|static files| CDN
+  SPA -->|"REST + cookie"| API
+  SPA <-->|WebSocket| WS
+  API --- WS
+  API --> PG
+  API --> ST
+  API -->|enqueue scan| Q
+  Q --> PG
+  Q --> ST
+  Q -->|"image bands → JSON"| AI
+  GH -->|deploy| Render
+  GH -->|deploy| Vercel

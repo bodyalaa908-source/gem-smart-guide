@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;500;700&family=Noto+Sans:wght@400;500&family=Noto+Sans+Egyptian+Hieroglyphs&family=Playfair+Display:wght@500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-warm text-ink font-sans antialiased; }
+  h1, h2, h3 { @apply font-serif text-navy; }
+}
+@layer components {
+  /* Egyptian hieroglyphs (U+13000 block) need a font that actually contains them; otherwise they show as empty boxes. */
+  .hiero { font-family: 'Noto Sans Egyptian Hieroglyphs', 'Segoe UI Historic', 'Aegyptus', 'Noto Sans Symbols 2', sans-serif; line-height: 1.2; unicode-bidi: isolate; direction: ltr; }
+  /* Egyptological transliteration (ꜣ ꜥ ḥ ḫ ẖ š ṯ ḏ): Inter and Noto Kufi lack ꜣ and ꜥ, so use fonts that have them. */
+  .translit { font-family: 'Noto Sans', 'Gentium Plus', 'Cambria', 'DejaVu Sans', 'Segoe UI', sans-serif; unicode-bidi: isolate; direction: ltr; }
+  .btn { @apply inline-flex items-center justify-center rounded-md px-5 py-2.5 text-sm font-medium transition duration-200 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-gold { @apply btn bg-gold text-navy hover:bg-gold-dark; }
+  .btn-navy { @apply btn bg-navy text-white hover:bg-navy-700; }
+  .btn-outline { @apply btn border border-navy/30 text-navy hover:border-gold hover:bg-gold/10; }
+  .btn-danger { @apply btn bg-red-700 text-white hover:bg-red-800; }
+  .input { @apply w-full rounded-md border border-navy/20 bg-white px-3 py-2 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30; }
+  .card { @apply rounded-xl bg-white shadow-sm ring-1 ring-navy/5 transition duration-300; }
+  .badge { @apply inline-block rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-5; }
+}

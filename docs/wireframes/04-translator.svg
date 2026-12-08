@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial, sans-serif" font-size="13">
+<rect width="800" height="520" fill="#fff" stroke="#999"/>
+<text x="620" y="512" font-size="11" fill="#888">Wireframe · Hieroglyph translator</text>
+<rect x="0" y="0" width="800" height="44" fill="#1b2a3b" stroke="#1b2a3b" rx="3"/>
+<text x="14" y="27" font-size="15" fill="#d7b56d" font-weight="bold">GEM Smart Guide</text>
+<text x="250" y="27" font-size="12" fill="#ddd" >Home</text>
+<text x="304" y="27" font-size="12" fill="#ddd" >Exhibits</text>
+<text x="390" y="27" font-size="12" fill="#ddd" >Services</text>
+<text x="476" y="27" font-size="12" fill="#ddd" >Guide</text>
+<text x="538" y="27" font-size="12" fill="#ddd" >Translator</text>
+<text x="640" y="27" font-size="12" fill="#ddd" >FAQ</text>
+<rect x="690" y="10" width="96" height="24" fill="#d7b56d" stroke="#d7b56d" rx="3"/>
+<text x="738.0" y="26.0" text-anchor="middle" font-size="12" fill="#333" >Login</text>
+<text x="40" y="80" font-size="20" fill="#333" font-weight="bold">Discover the language of ancient Egypt</text>
+<rect x="40" y="95" width="720" height="34" fill="#fff7dd" stroke="#888" rx="3"/>
+<text x="48" y="116.0" text-anchor="start" font-size="12" fill="#333" >Prototype notice: suggested readings, not verified history</text>
+<rect x="40" y="145" width="720" height="210" fill="#fff" stroke="#d7b56d" rx="3"/>
+<rect x="260" y="225" width="130" height="34" fill="#d7b56d" stroke="#888" rx="3"/>
+<text x="325.0" y="246.0" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">Upload image</text>
+<rect x="400" y="225" width="130" height="34" fill="#fff" stroke="#888" rx="3"/>
+<text x="465.0" y="246.0" text-anchor="middle" font-size="13" fill="#333" >Take photo</text>
+<text x="300" y="290" font-size="11" fill="#333" >JPG, PNG or WebP · up to 15 MB</text>
+<text x="40" y="385" font-size="15" fill="#333" font-weight="bold">How it works</text>
+<rect x="40" y="395" width="170" height="70" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="125.0" y="434.0" text-anchor="middle" font-size="12" fill="#333" >1. step</text>
+<rect x="222" y="395" width="170" height="70" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="307.0" y="434.0" text-anchor="middle" font-size="12" fill="#333" >2. step</text>
+<rect x="404" y="395" width="170" height="70" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="489.0" y="434.0" text-anchor="middle" font-size="12" fill="#333" >3. step</text>
+<rect x="586" y="395" width="170" height="70" fill="#f7f3ea" stroke="#888" rx="3"/>
+<text x="671.0" y="434.0" text-anchor="middle" font-size="12" fill="#333" >4. step</text></svg>

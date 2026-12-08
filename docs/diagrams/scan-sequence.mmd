@@ -1,0 +1,26 @@
+sequenceDiagram
+  actor V as Visitor
+  participant C as React client
+  participant A as API
+  participant S as Storage (private)
+  participant W as Worker
+  participant M as Recognition model
+  actor T as Staff reviewer
+  V->>C: choose photo
+  C->>C: rotate / crop / shrink to ≤2000px JPEG
+  C->>A: POST /hieroglyphics/scans (multipart)
+  A->>A: auth · rate limit · magic-byte check
+  A->>S: store original
+  A-->>C: 202 {id, status: queued}
+  W->>S: load original
+  W->>W: normalise, split into bands
+  loop each band
+    W->>M: image + known-sign list
+    M-->>W: JSON signs + confidence
+  end
+  W->>W: merge · confidence gate (< 0.6 ⇒ no translation)
+  W-->>C: WebSocket scan:updated
+  C->>A: GET /hieroglyphics/scans/:id
+  A-->>C: glyphs, readings, status pending_review
+  T->>A: approve / correct / reject
+  A-->>C: WebSocket review decision
