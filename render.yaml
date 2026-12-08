@@ -1,22 +1,70 @@
-# Render Blueprint: API (Node). Frontend is deployed on Vercel (see README).
+# GEM Smart Guide - Render API
 services:
   - type: web
     name: gem-smart-guide-api
     runtime: node
     rootDir: server
     plan: free
+
     buildCommand: npm ci
     startCommand: npm run migrate && npm start
+
     healthCheckPath: /api/health
+
     envVars:
-      - { key: NODE_ENV, value: production }
-      - { key: COOKIE_SAMESITE, value: none }      # client and API are on different domains
-      - { key: CLIENT_ORIGIN, sync: false }        # e.g. https://gem-smart-guide.vercel.app
-      - { key: DATABASE_URL, sync: false }         # Supabase Session pooler string
-      - { key: SUPABASE_URL, sync: false }
-      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
-      - { key: SUPABASE_BUCKET, value: gem-media }
-      - { key: SUPABASE_PRIVATE_BUCKET, value: gem-scans }
-      - { key: JWT_SECRET, generateValue: true }
-      - { key: ANTHROPIC_API_KEY, sync: false }    # optional
-      - { key: ANTHROPIC_MODEL, value: claude-sonnet-5-5 }
+      - key: NODE_ENV
+        value: production
+
+      - key: PORT
+        value: 4000
+
+      - key: DB_SSL
+        value: true
+
+      - key: STORAGE_DRIVER
+        value: supabase
+
+      - key: COOKIE_SAMESITE
+        value: none
+
+      - key: CLIENT_ORIGIN
+        sync: false
+
+      - key: DATABASE_URL
+        sync: false
+
+      - key: SUPABASE_URL
+        sync: false
+
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+
+      - key: SUPABASE_BUCKET
+        value: gem-media
+
+      - key: SUPABASE_PRIVATE_BUCKET
+        value: gem-scans
+
+      - key: JWT_SECRET
+        generateValue: true
+
+      - key: BCRYPT_ROUNDS
+        value: 12
+
+      - key: GEMINI_API_KEY
+        sync: false
+
+      - key: GEMINI_MODEL
+        value: gemini-3.6-flash
+
+      - key: ANTHROPIC_API_KEY
+        sync: false
+
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-5-5
+
+      - key: RECOGNITION_BANDS
+        value: 3
+
+      - key: RECOGNITION_MIN_CONFIDENCE
+        value: 0.6
